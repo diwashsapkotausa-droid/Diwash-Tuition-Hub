@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diwash Tuition Hub — Mathematics Mastery (Up to Class 12)</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#111111',
+            chalk: '#FFFFFF',
+            mist: '#F6F6F6',
+            ash: '#555555',
+            line: '#E2E2E2',
+          },
+          fontFamily: {
+            heading: ['"Plus Jakarta Sans"', 'sans-serif'],
+            sans: ['"Inter"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #111111;
+      font-family: 'Inter', sans-serif;
+    }
+    h1, h2, h3, h4, .font-heading {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    /* Subtle architectural math grid background */
+    .math-grid {
+      background-size: 32px 32px;
+      background-image: 
+        linear-gradient(to right, rgba(17, 17, 17, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(17, 17, 17, 0.04) 1px, transparent 1px);
+    }
+    .step-transition {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-ink selection:text-chalk overflow-x-hidden">
+
+  <!-- Top Announcement Strip -->
+  <div class="bg-ink text-chalk text-xs sm:text-sm py-2 px-4 text-center tracking-wide border-b border-ink">
+    <span class="font-medium">नयाँ भर्ना खुलेको छ (Admissions Open 2083/2026):</span>
+    <span class="opacity-90 ml-1">Classes 6–10 (SEE) &amp; Class 11–12 (+2 Mathematics) — Free Diagnostic Demo Class</span>
+  </div>
+
+  <!-- Navigation Header with Custom Geometric Math Emblem -->
+  <header class="sticky top-0 z-50 bg-chalk/95 backdrop-blur border-b border-ink/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Logo Lockup -->
+      <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+        <!-- Custom Crisp Geometric Mathematics SVG Emblem -->
+        <div class="w-12 h-12 rounded-xl border-2 border-ink bg-chalk flex items-center justify-center p-1.5 transition-transform duration-200 group-hover:scale-105">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-label="Diwash Tuition Hub Geometric Logo">
+            <!-- Coordinate Axes & Sine Curve -->
+            <line x1="14" y1="45" x2="86" y2="45" stroke="#111111" stroke-width="2.4" stroke-linecap="round"/>
+            <polyline points="81,41 86,45 81,49" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="25" y1="22" x2="25" y2="62" stroke="#111111" stroke-width="2.4" stroke-linecap="round"/>
+            <polyline points="21,27 25,22 29,27" stroke="#111111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 25 45 Q 37 26, 49 45 T 73 45" stroke="#111111" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+            <!-- Open Notebook Silhouette -->
+            <path d="M 14 78 Q 32 72, 50 79 Q 68 72, 86 78 L 86 85 Q 68 79, 50 86 Q 32 79, 14 85 Z" fill="#111111"/>
+            <path d="M 18 60 Q 34 56, 50 63 Q 66 56, 82 60 L 82 75 Q 66 70, 50 77 Q 34 70, 18 75 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2.8" stroke-linejoin="round"/>
+            <line x1="50" y1="63" x2="50" y2="77" stroke="#111111" stroke-width="2.4"/>
+            <!-- Geometric Compass -->
+            <rect x="47.5" y="7" width="5" height="8" rx="2" fill="#111111"/>
+            <circle cx="50" cy="21" r="6" fill="#FFFFFF" stroke="#111111" stroke-width="3"/>
+            <circle cx="50" cy="21" r="1.8" fill="#111111"/>
+            <line x1="46" y1="26" x2="31" y2="66" stroke="#111111" stroke-width="3.4" stroke-linecap="round"/>
+            <line x1="54" y1="26" x2="69" y2="66" stroke="#111111" stroke-width="3.4" stroke-linecap="round"/>
+            <line x1="36" y1="38" x2="64" y2="38" stroke="#111111" stroke-width="2.4" stroke-linecap="round"/>
+            <!-- Diagonal Ruler Accent -->
+            <g transform="translate(55, 56) rotate(-45)">
+              <rect x="0" y="0" width="28" height="7" rx="1" fill="#FFFFFF" stroke="#111111" stroke-width="2.2"/>
+              <line x1="5" y1="0" x2="5" y2="3" stroke="#111111" stroke-width="1.6"/>
+              <line x1="10" y1="0" x2="10" y2="3" stroke="#111111" stroke-width="1.6"/>
+              <line x1="15" y1="0" x2="15" y2="3" stroke="#111111" stroke-width="1.6"/>
+              <line x1="20" y1="0" x2="20" y2="3" stroke="#111111" stroke-width="1.6"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <span class="block font-heading font-extrabold text-lg sm:text-xl tracking-tight text-ink leading-none">
+            DIWASH TUITION HUB
+          </span>
+          <span class="flex items-center gap-2 mt-1 text-[11px] font-semibold tracking-[0.2em] text-ash uppercase">
+            <span class="w-4 h-[1.5px] bg-ink inline-block"></span>
+            MATHEMATICS
+            <span class="w-4 h-[1.5px] bg-ink inline-block"></span>
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-ink">
+        <a href="#programs" class="hover:opacity-65 transition-opacity">Programs (कक्षा ६–१२)</a>
+        <a href="#concept-lab" class="hover:opacity-65 transition-opacity">Step-by-Step Solver</a>
+        <a href="#schedule" class="hover:opacity-65 transition-opacity">Weekly Schedule</a>
+        <a href="#enroll" class="px-5 py-2.5 rounded-lg bg-ink text-chalk font-semibold hover:bg-ink/85 transition-colors">
+          Enroll / Demo Class
+        </a>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg border border-ink/20 text-ink hover:bg-mist">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-chalk border-b border-ink/15 px-4 pt-3 pb-5 space-y-3">
+      <a href="#programs" class="block py-2 text-sm font-medium text-ink border-b border-line">Programs (कक्षा ६–१२)</a>
+      <a href="#concept-lab" class="block py-2 text-sm font-medium text-ink border-b border-line">Step-by-Step Solver</a>
+      <a href="#schedule" class="block py-2 text-sm font-medium text-ink border-b border-line">Weekly Schedule</a>
+      <a href="#enroll" class="block w-full text-center py-3 rounded-lg bg-ink text-chalk text-sm font-semibold">
+        Book Free Demo Class
+      </a>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="top" class="math-grid border-b border-ink/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Left Column: Core Value Proposition -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-ink bg-chalk text-xs font-semibold tracking-wide uppercase">
+            <span class="w-2 h-2 rounded-full bg-ink"></span>
+            Focused Mathematics Coaching • Up to Class 12
+          </div>
+
+          <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-[54px] text-ink tracking-tight leading-[1.12]">
+            Master Every Theorem.<br />
+            Score <span class="underline decoration-4 underline-offset-8">A+ in Mathematics.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-ash leading-relaxed max-w-2xl">
+            गणितको डर हटाउनुहोस् र स्पष्ट अवधारणा (Concept Clarity) सहित उत्कृष्ट अंक हासिल गर्नुहोस्। At <strong class="text-ink font-semibold">Diwash Tuition Hub</strong>, we break down complex algebra, geometry, trigonometry, and calculus into logical, step-by-step solutions for students up to <strong class="text-ink font-semibold">Class 12</strong>.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row gap-4 pt-2">
+            <a href="#enroll" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl bg-ink text-chalk font-heading font-bold text-base hover:bg-ink/90 transition-all shadow-sm">
+              <span>Join Free Demo Class</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+            </a>
+            <a href="#concept-lab" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-xl border-2 border-ink bg-chalk text-ink font-heading font-bold text-base hover:bg-mist transition-all">
+              <span>Try Interactive Math Solver</span>
+            </a>
+          </div>
+
+          <!-- Key Trust Metrics -->
+          <div class="grid grid-cols-3 gap-4 pt-6 border-t border-ink/15 max-w-xl">
+            <div>
+              <p class="font-heading font-extrabold text-2xl sm:text-3xl text-ink">6–12</p>
+              <p class="text-xs sm:text-sm text-ash mt-0.5">Grades Covered (NEB/SEE)</p>
+            </div>
+            <div>
+              <p class="font-heading font-extrabold text-2xl sm:text-3xl text-ink">15 Max</p>
+              <p class="text-xs sm:text-sm text-ash mt-0.5">Students Per Batch</p>
+            </div>
+            <div>
+              <p class="font-heading font-extrabold text-2xl sm:text-3xl text-ink">Weekly</p>
+              <p class="text-xs sm:text-sm text-ash mt-0.5">Board-Pattern Mock Tests</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Crisp Whiteboard Blueprint Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl border-2 border-ink bg-chalk p-6 sm:p-8 shadow-[8px_8px_0px_0px_#111111]">
+            <div class="flex items-center justify-between pb-4 border-b border-line">
+              <div class="flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-ink"></span>
+                <span class="w-3 h-3 rounded-full border border-ink"></span>
+                <span class="w-3 h-3 rounded-full border border-ink"></span>
+              </div>
+              <span class="text-xs font-mono font-semibold uppercase tracking-wider text-ash">Whiteboard Blueprint // Unit 04</span>
+            </div>
+
+            <!-- Interactive Mini Visual Diagram -->
+            <div class="my-6 p-4 rounded-xl bg-mist border border-ink/15">
+              <svg viewBox="0 0 320 150" class="w-full h-auto" aria-label="Coordinate Geometry and Calculus Graph">
+                <!-- Grid Lines -->
+                <g stroke="#111111" stroke-opacity="0.08" stroke-width="1">
+                  <line x1="0" y1="30" x2="320" y2="30"/>
+                  <line x1="0" y1="60" x2="320" y2="60"/>
+                  <line x1="0" y1="90" x2="320" y2="90"/>
+                  <line x1="0" y1="120" x2="320" y2="120"/>
+                  <line x1="40" y1="0" x2="40" y2="150"/>
+                  <line x1="80" y1="0" x2="80" y2="150"/>
+                  <line x1="120" y1="0" x2="120" y2="150"/>
+                  <line x1="160" y1="0" x2="160" y2="150"/>
+                  <line x1="200" y1="0" x2="200" y2="150"/>
+                  <line x1="240" y1="0" x2="240" y2="150"/>
+                  <line x1="280" y1="0" x2="280" y2="150"/>
+                </g>
+                <!-- X and Y Axes -->
+                <line x1="20" y1="90" x2="300" y2="90" stroke="#111111" stroke-width="2"/>
+                <polyline points="294,86 300,90 294,94" fill="none" stroke="#111111" stroke-width="2"/>
+                <line x1="80" y1="140" x2="80" y2="14" stroke="#111111" stroke-width="2"/>
+                <polyline points="76,20 80,14 84,20" fill="none" stroke="#111111" stroke-width="2"/>
+                <!-- Parabola / Curve -->
+                <path d="M 35 125 Q 140 5, 255 115" fill="none" stroke="#111111" stroke-width="2.5"/>
+                <!-- Tangent Line -->
+                <line x1="75" y1="82" x2="215" y2="32" stroke="#111111" stroke-width="1.8" stroke-dasharray="5,4"/>
+                <circle cx="145" cy="57" r="4.5" fill="#111111"/>
+                <!-- Labels -->
+                <text x="153" y="52" fill="#111111" font-family="Inter, sans-serif" font-size="11" font-weight="600">P(x, f(x))</text>
+                <text x="275" y="105" fill="#111111" font-family="Inter, sans-serif" font-size="11" font-weight="600">x</text>
+                <text x="66" y="24" fill="#111111" font-family="Inter, sans-serif" font-size="11" font-weight="600">y</text>
+              </svg>
+            </div>
+
+            <div class="space-y-3">
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-md bg-ink text-chalk text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">01</span>
+                <p class="text-sm text-ink"><strong class="font-semibold">Zero Rote Memorization:</strong> Every formula is derived visually so students understand <em>why</em> it works.</p>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-md bg-ink text-chalk text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">02</span>
+                <p class="text-sm text-ink"><strong class="font-semibold">Exam-Ready Precision:</strong> Neat step-marking habits tailored for SEE and NEB Class 11–12 board exams.</p>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-md bg-ink text-chalk text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">03</span>
+                <p class="text-sm text-ink"><strong class="font-semibold">1-on-1 Doubt Clearing:</strong> Dedicated daily problem clinics before and after regular batches.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. CLASS-WISE MATH PROGRAMS WITH INTERACTIVE FILTER TABS -->
+  <section id="programs" class="py-20 bg-chalk border-b border-ink/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold tracking-[0.18em] uppercase text-ash">Structured Curriculum</span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-ink mt-2">
+            Mathematics Programs (Up to Class 12)
+          </h2>
+          <p class="text-ash text-base mt-2 max-w-2xl">
+            आधारभूत कक्षा ६ देखि कक्षा १२ (+२) सम्मको पाठ्यक्रम अनुसार तयार पारिएको विशेष गणित कक्षाहरू।
+          </p>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div role="tablist" aria-label="Filter Mathematics Programs" class="inline-flex flex-wrap gap-2 p-1.5 rounded-xl bg-mist border border-ink/15">
+          <button type="button" data-filter="all" class="program-tab active px-4 py-2 rounded-lg text-sm font-semibold bg-ink text-chalk transition-colors">
+            All Classes
+          </button>
+          <button type="button" data-filter="foundation" class="program-tab px-4 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-chalk transition-colors">
+            Class 6–8
+          </button>
+          <button type="button" data-filter="see" class="program-tab px-4 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-chalk transition-colors">
+            Class 9–10 (SEE)
+          </button>
+          <button type="button" data-filter="plus2" class="program-tab px-4 py-2 rounded-lg text-sm font-semibold text-ink hover:bg-chalk transition-colors">
+            Class 11–12 (+2)
+          </button>
+        </div>
+      </div>
+
+      <!-- Programs Grid -->
+      <div id="programs-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- Card 1: Foundational Classes 6-8 -->
+        <article data-category="foundation" class="program-card rounded-2xl border-2 border-ink bg-chalk p-7 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-md bg-mist border border-ink/20 text-xs font-bold uppercase tracking-wider text-ink">
+                Classes 6 – 8
+              </span>
+              <span class="font-mono text-xs font-semibold text-ash">Level 01</span>
+            </div>
+            <h3 class="font-heading font-bold text-2xl text-ink">Foundational Math</h3>
+            <p class="text-sm text-ash mt-2 leading-relaxed">
+              बलियो गणितीय आधार निर्माण (Strong Basics): Eliminating calculation errors and building logical confidence early.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-ink border-t border-line pt-5">
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Arithmetic, Fractions, Ratios &amp; Percentages</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Algebraic Expressions &amp; Linear Equations</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Euclidean Geometry, Angles &amp; Mensuration</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Sets, Venn Diagrams &amp; Number Systems</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-4 border-t border-line flex items-center justify-between">
+            <span class="text-xs font-semibold text-ash">5 Days / Week • 1 Hr</span>
+            <a href="#enroll" class="text-sm font-heading font-bold text-ink underline underline-offset-4 hover:opacity-70">
+              Enroll Now →
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: SEE Board Prep Classes 9-10 -->
+        <article data-category="see" class="program-card rounded-2xl border-2 border-ink bg-ink text-chalk p-7 flex flex-col justify-between shadow-[6px_6px_0px_0px_rgba(17,17,17,0.2)] transition-transform duration-200 hover:-translate-y-1">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-md bg-chalk text-ink text-xs font-bold uppercase tracking-wider">
+                Classes 9 – 10 (SEE)
+              </span>
+              <span class="font-mono text-xs font-semibold text-chalk/75">Most Popular</span>
+            </div>
+            <h3 class="font-heading font-bold text-2xl text-chalk">Compulsory &amp; Optional Math</h3>
+            <p class="text-sm text-chalk/80 mt-2 leading-relaxed">
+              SEE परीक्षामा 4.0 GPA लक्ष्य: Complete CDC syllabus mastery with 10-set past paper drills and theorem proofs.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-chalk border-t border-chalk/20 pt-5">
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-chalk"></span>
+                <span>Compound Interest, Population &amp; Mensuration</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-chalk"></span>
+                <span>Circle Theorems &amp; Out-Theorem Proof Mastery</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-chalk"></span>
+                <span>Opt. Math: Trigonometry, Matrices &amp; Coordinate</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-chalk"></span>
+                <span>Weekly 3-Hour SEE Model Exam &amp; Paper Review</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-4 border-t border-chalk/20 flex items-center justify-between">
+            <span class="text-xs font-semibold text-chalk/80">6 Days / Week • 1.5 Hrs</span>
+            <a href="#enroll" class="text-sm font-heading font-bold text-chalk underline underline-offset-4 hover:opacity-80">
+              Reserve Seat →
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Higher Secondary +2 (Class 11-12) -->
+        <article data-category="plus2" class="program-card rounded-2xl border-2 border-ink bg-chalk p-7 flex flex-col justify-between transition-transform duration-200 hover:-translate-y-1">
+          <div>
+            <div class="flex items-center justify-between mb-5">
+              <span class="px-3 py-1 rounded-md bg-mist border border-ink/20 text-xs font-bold uppercase tracking-wider text-ink">
+                Classes 11 – 12 (+2)
+              </span>
+              <span class="font-mono text-xs font-semibold text-ash">NEB Board</span>
+            </div>
+            <h3 class="font-heading font-bold text-2xl text-ink">Higher Secondary Math</h3>
+            <p class="text-sm text-ash mt-2 leading-relaxed">
+              कक्षा ११ र १२ (Science &amp; Management): Deep analytical coaching for NEB Board Exams and IOE/CEE foundations.
+            </p>
+            <ul class="mt-6 space-y-2.5 text-sm text-ink border-t border-line pt-5">
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Calculus: Limits, Derivatives &amp; Antiderivatives</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Vectors, Conic Sections &amp; 3D Coordinates</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Algebra: Permutations, Binomial &amp; Complex Nos.</span>
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-ink"></span>
+                <span>Statistics, Probability &amp; Computational Methods</span>
+              </li>
+            </ul>
+          </div>
+          <div class="mt-8 pt-4 border-t border-line flex items-center justify-between">
+            <span class="text-xs font-semibold text-ash">6 Days / Week • 1.5 Hrs</span>
+            <a href="#enroll" class="text-sm font-heading font-bold text-ink underline underline-offset-4 hover:opacity-70">
+              Enroll Now →
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. INTERACTIVE PRACTICE & CONCEPT EXPLORER -->
+  <section id="concept-lab" class="py-20 bg-mist border-b border-ink/15">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold tracking-[0.18em] uppercase text-ash">Interactive Concept Lab</span>
+        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-ink mt-2">
+          Experience Our Step-by-Step Method
+        </h2>
+        <p class="text-ash text-base mt-2">
+          हामी कसरी पढाउँछौं? तलको कक्षा छान्नुहोस् र प्रत्येक चरण (Step-by-Step) खोलेर समाधान हेर्नुहोस्।
+        </p>
+      </div>
+
+      <!-- Problem Level Switcher -->
+      <div class="flex justify-center gap-3 mb-8">
+        <button type="button" id="btn-problem-10" class="solver-level-btn px-5 py-3 rounded-xl border-2 border-ink bg-ink text-chalk font-heading font-bold text-sm transition-all">
+          Class 10 (SEE) — Trigonometry
+        </button>
+        <button type="button" id="btn-problem-12" class="solver-level-btn px-5 py-3 rounded-xl border-2 border-ink bg-chalk text-ink font-heading font-bold text-sm hover:bg-chalk/80 transition-all">
+          Class 12 (+2) — Differential Calculus
+        </button>
+      </div>
+
+      <!-- Solver Card -->
+      <div class="rounded-2xl border-2 border-ink bg-chalk p-6 sm:p-10 shadow-[8px_8px_0px_0px_#111111]">
+        <div class="flex flex-wrap items-center justify-between gap-3 pb-5 border-b border-line">
+          <div>
+            <span id="problem-badge" class="inline-block px-3 py-1 rounded-md bg-ink text-chalk text-xs font-bold uppercase tracking-wider">
+              SEE Optional Math • 4 Marks Question
+            </span>
+            <h3 id="problem-title" class="font-heading font-bold text-xl sm:text-2xl text-ink mt-3">
+              Prove that: (sin θ + cos θ)² + (sin θ − cos θ)² = 2
+            </h3>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="btn-next-step" class="px-4 py-2.5 rounded-lg bg-ink text-chalk text-xs sm:text-sm font-semibold hover:bg-ink/85 transition-colors">
+              Reveal Next Step (+1)
+            </button>
+            <button type="button" id="btn-reset-steps" class="px-3.5 py-2.5 rounded-lg border border-ink text-ink text-xs sm:text-sm font-semibold hover:bg-mist transition-colors">
+              Reset
+            </button>
+          </div>
+        </div>
+
+        <!-- Mentor Tip Banner -->
+        <div class="mt-5 p-4 rounded-xl bg-mist border border-ink/15 flex items-start gap-3">
+          <span class="px-2 py-0.5 rounded bg-ink text-chalk text-[11px] font-bold uppercase shrink-0 mt-0.5">Mentor Tip</span>
+          <p id="mentor-tip" class="text-sm text-ink">
+            Identify the algebraic identities <strong>(a + b)² = a² + 2ab + b²</strong> and <strong>(a − b)² = a² − 2ab + b²</strong> before applying the Pythagorean identity <strong>sin²θ + cos²θ = 1</strong>.
+          </p>
+        </div>
+
+        <!-- Steps Container -->
+        <div id="steps-container" class="mt-6 space-y-4">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Progress Footer -->
+        <div class="mt-6 pt-4 border-t border-line flex items-center justify-between text-xs font-medium text-ash">
+          <span id="step-counter">Showing 1 of 4 steps</span>
+          <button type="button" id="btn-show-all" class="font-semibold text-ink underline underline-offset-4 hover:opacity-70">
+            Show Complete Solution
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. WEEKLY TUITION SCHEDULE & BATCH TIMINGS -->
+  <section id="schedule" class="py-20 bg-chalk border-b border-ink/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold tracking-[0.18em] uppercase text-ash">Morning &amp; Evening Shifts</span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-ink mt-2">
+            Weekly Tuition Schedule &amp; Batches
+          </h2>
+        </div>
+        <p class="text-sm text-ash">
+          *Saturday: Mandatory Weekly Board-Standard Test &amp; Individual Paper Feedback
+        </p>
+      </div>
+
+      <!-- Responsive Schedule Table -->
+      <div class="overflow-x-auto rounded-2xl border-2 border-ink">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-ink text-chalk text-xs sm:text-sm uppercase tracking-wider">
+              <th class="py-4 px-5 font-heading font-bold">Batch &amp; Time</th>
+              <th class="py-4 px-5 font-heading font-bold">Target Class</th>
+              <th class="py-4 px-5 font-heading font-bold">Focus Subject</th>
+              <th class="py-4 px-5 font-heading font-bold">Days</th>
+              <th class="py-4 px-5 font-heading font-bold text-right">Seat Status</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-ink/15 text-sm">
+            <tr class="hover:bg-mist transition-colors">
+              <td class="py-4 px-5 font-mono font-semibold text-ink whitespace-nowrap">06:15 AM – 07:45 AM</td>
+              <td class="py-4 px-5 font-semibold text-ink">Class 12 (+2 NEB)</td>
+              <td class="py-4 px-5 text-ash">Calculus, Vectors &amp; Mechanics</td>
+              <td class="py-4 px-5 text-ink">Sun – Fri</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <span class="inline-block px-3 py-1 rounded-full border border-ink text-xs font-bold text-ink">4 Seats Left</span>
+              </td>
+            </tr>
+            <tr class="hover:bg-mist transition-colors">
+              <td class="py-4 px-5 font-mono font-semibold text-ink whitespace-nowrap">07:45 AM – 09:00 AM</td>
+              <td class="py-4 px-5 font-semibold text-ink">Class 11 (+2 NEB)</td>
+              <td class="py-4 px-5 text-ash">Algebra, Trigonometry &amp; Coordinate</td>
+              <td class="py-4 px-5 text-ink">Sun – Fri</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <span class="inline-block px-3 py-1 rounded-full border border-ink text-xs font-bold text-ink">Open</span>
+              </td>
+            </tr>
+            <tr class="hover:bg-mist transition-colors">
+              <td class="py-4 px-5 font-mono font-semibold text-ink whitespace-nowrap">04:15 PM – 05:15 PM</td>
+              <td class="py-4 px-5 font-semibold text-ink">Classes 6, 7 &amp; 8</td>
+              <td class="py-4 px-5 text-ash">Foundational Arithmetic, Algebra &amp; Geometry</td>
+              <td class="py-4 px-5 text-ink">Sun – Thu</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <span class="inline-block px-3 py-1 rounded-full border border-ink text-xs font-bold text-ink">Open</span>
+              </td>
+            </tr>
+            <tr class="hover:bg-mist transition-colors">
+              <td class="py-4 px-5 font-mono font-semibold text-ink whitespace-nowrap">05:15 PM – 06:45 PM</td>
+              <td class="py-4 px-5 font-semibold text-ink">Class 9 &amp; 10 (SEE)</td>
+              <td class="py-4 px-5 text-ash">Compulsory &amp; Optional Mathematics</td>
+              <td class="py-4 px-5 text-ink">Sun – Fri</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <span class="inline-block px-3 py-1 rounded-full bg-ink text-chalk text-xs font-bold">3 Seats Left</span>
+              </td>
+            </tr>
+            <tr class="bg-mist/70">
+              <td class="py-4 px-5 font-mono font-semibold text-ink whitespace-nowrap">08:00 AM – 11:00 AM</td>
+              <td class="py-4 px-5 font-semibold text-ink">All Batches (6–12)</td>
+              <td class="py-4 px-5 text-ink font-medium">Weekly Board-Pattern Exam &amp; Doubt Clinic</td>
+              <td class="py-4 px-5 font-semibold text-ink">Saturday</td>
+              <td class="py-4 px-5 text-right whitespace-nowrap">
+                <span class="inline-block px-3 py-1 rounded-full border border-ink text-xs font-bold text-ink">Included</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. STUDENT ENROLLMENT / FREE DEMO CLASS INQUIRY FORM -->
+  <section id="enroll" class="py-20 bg-chalk">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <!-- Left Info Column -->
+        <div class="lg:col-span-5 space-y-6">
+          <span class="text-xs font-bold tracking-[0.18em] uppercase text-ash">Start Your Journey</span>
+          <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-ink leading-tight">
+            Book a Free Mathematics Assessment &amp; Demo Class
+          </h2>
+          <p class="text-ash text-base leading-relaxed">
+            विद्यार्थीको हालको गणितीय स्तर जाँच गरी उपयुक्त ब्याचमा भर्ना हुन आजै फारम भर्नुहोस्। Parents and students are welcome to visit for a personal academic consultation.
+          </p>
+
+          <div class="space-y-4 pt-4 border-t border-line">
+            <div class="p-4 rounded-xl border border-ink/20 bg-mist">
+              <p class="text-xs font-bold uppercase tracking-wider text-ash">Direct Academic Desk</p>
+              <p class="font-heading font-bold text-lg text-ink mt-1">Diwash Tuition Hub — Mathematics</p>
+              <p class="text-sm text-ash mt-1">Sun – Sat • 6:00 AM – 7:00 PM</p>
+            </div>
+            <div class="p-4 rounded-xl border border-ink/20 bg-chalk">
+              <p class="text-xs font-bold uppercase tracking-wider text-ash">What Happens Next?</p>
+              <p class="text-sm text-ink mt-1">
+                1. We confirm your preferred batch timing.<br />
+                2. Attend 2 free trial classes with full study notes.<br />
+                3. Receive a personalized chapter-wise score improvement plan.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Form Column -->
+        <div class="lg:col-span-7">
+          <div class="rounded-2xl border-2 border-ink bg-chalk p-6 sm:p-10 shadow-[8px_8px_0px_0px_#111111]">
+            <form id="enrollment-form" class="space-y-5" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="student-name" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">
+                    Student Full Name *
+                  </label>
+                  <input type="text" id="student-name" name="studentName" required placeholder="e.g., Aarav Sharma"
+                    class="w-full px-4 py-3 rounded-xl border-2 border-ink/25 bg-chalk text-ink text-sm focus:outline-none focus:border-ink transition-colors" />
+                </div>
+                <div>
+                  <label for="phone-number" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">
+                    Parent / Student Phone *
+                  </label>
+                  <input type="tel" id="phone-number" name="phoneNumber" required placeholder="e.g., 98XXXXXXXX"
+                    class="w-full px-4 py-3 rounded-xl border-2 border-ink/25 bg-chalk text-ink text-sm focus:outline-none focus:border-ink transition-colors" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div>
+                  <label for="grade-select" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">
+                    Current Class / Grade *
+                  </label>
+                  <select id="grade-select" name="grade" required
+                    class="w-full px-4 py-3 rounded-xl border-2 border-ink/25 bg-chalk text-ink text-sm focus:outline-none focus:border-ink transition-colors">
+                    <option value="">Select Class (Up to 12)</option>
+                    <option value="Class 6–7">Class 6 – 7 (Foundational)</option>
+                    <option value="Class 8 (BLE)">Class 8 (BLE Level)</option>
+                    <option value="Class 9">Class 9 (C. Math / Opt. Math)</option>
+                    <option value="Class 10 (SEE)">Class 10 (SEE Board Batch)</option>
+                    <option value="Class 11 (+2)">Class 11 (+2 Mathematics)</option>
+                    <option value="Class 12 (+2)">Class 12 (+2 Board Mathematics)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="shift-select" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">
+                    Preferred Shift
+                  </label>
+                  <select id="shift-select" name="shift"
+                    class="w-full px-4 py-3 rounded-xl border-2 border-ink/25 bg-chalk text-ink text-sm focus:outline-none focus:border-ink transition-colors">
+                    <option value="Morning Shift (6:15 AM – 9:00 AM)">Morning Shift (6:15 AM – 9:00 AM)</option>
+                    <option value="Evening Shift (4:15 PM – 6:45 PM)">Evening Shift (4:15 PM – 6:45 PM)</option>
+                    <option value="Weekend Mock Test & Clinic">Weekend Mock Test &amp; Clinic</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="focus-notes" class="block text-xs font-bold uppercase tracking-wider text-ink mb-2">
+                  Topics You Want Extra Help With (Optional)
+                </label>
+                <textarea id="focus-notes" name="notes" rows="3" placeholder="e.g., Geometry proofs, Trigonometry, Calculus derivatives, or overall exam speed..."
+                  class="w-full px-4 py-3 rounded-xl border-2 border-ink/25 bg-chalk text-ink text-sm focus:outline-none focus:border-ink transition-colors"></textarea>
+              </div>
+
+              <!-- Error Message Box (No alert() used) -->
+              <div id="form-error" class="hidden p-3.5 rounded-xl border-2 border-ink bg-mist text-ink text-sm font-medium">
+                Please enter the student's full name, phone number, and select a class before submitting.
+              </div>
+
+              <button type="submit" class="w-full py-4 px-6 rounded-xl bg-ink text-chalk font-heading font-bold text-base hover:bg-ink/90 transition-all cursor-pointer">
+                Confirm Free Demo Class Registration
+              </button>
+            </form>
+
+            <!-- Interactive Confirmation State -->
+            <div id="form-confirmation" class="hidden text-center py-8 space-y-4">
+              <div class="w-14 h-14 rounded-2xl bg-ink text-chalk mx-auto flex items-center justify-center">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <h3 class="font-heading font-extrabold text-2xl text-ink">
+                Demo Class Seat Reserved!
+              </h3>
+              <p id="confirmation-summary" class="text-sm text-ash max-w-md mx-auto leading-relaxed">
+                Thank you! Your inquiry has been recorded.
+              </p>
+              <div class="pt-3">
+                <button type="button" id="btn-another-inquiry" class="px-5 py-2.5 rounded-xl border-2 border-ink text-ink text-sm font-semibold hover:bg-mist transition-colors">
+                  Register Another Student
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-ink text-chalk py-12 border-t border-ink">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-chalk text-ink flex items-center justify-center font-heading font-extrabold text-lg">
+          D
+        </div>
+        <div>
+          <p class="font-heading font-bold text-base tracking-tight">DIWASH TUITION HUB</p>
+          <p class="text-xs text-chalk/70 tracking-widest uppercase">Mathematics • Up to Class 12</p>
+        </div>
+      </div>
+      <p class="text-xs text-chalk/70 text-center sm:text-right">
+        &copy; 2026 Diwash Tuition Hub. Clarity, Discipline &amp; Mathematical Excellence.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Interactive JavaScript -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mobile Navigation Toggle
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+      }
+
+      // 2. Program Filter Tabs
+      const tabs = document.querySelectorAll('.program-tab');
+      const cards = document.querySelectorAll('.program-card');
+
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const filter = tab.getAttribute('data-filter');
+
+          // Update active tab styling
+          tabs.forEach(t => {
+            t.classList.remove('bg-ink', 'text-chalk');
+            t.classList.add('text-ink');
+          });
+          tab.classList.add('bg-ink', 'text-chalk');
+
+          // Filter cards cleanly
+          cards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (filter === 'all' || category === filter) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+      // 3. Interactive Step-by-Step Math Concept Explorer
+      const problems = {
+        class10: {
+          badge: 'SEE Optional Math • 4 Marks Question',
+          title: 'Prove that: (sin θ + cos θ)² + (sin θ − cos θ)² = 2',
+          tip: 'Expand each bracket using (a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b², then apply sin²θ + cos²θ = 1.',
+          steps: [
+            {
+              label: 'Step 1 — Write Left-Hand Side (L.H.S.)',
+              math: 'L.H.S. = (sin θ + cos θ)² + (sin θ − cos θ)²',
+              note: 'Start clearly from the complex side for full board exam step marks.'
+            },
+            {
+              label: 'Step 2 — Expand Both Algebraic Squares',
+              math: '= (sin²θ + 2·sin θ·cos θ + cos²θ) + (sin²θ − 2·sin θ·cos θ + cos²θ)',
+              note: 'Notice how +2·sin θ·cos θ and −2·sin θ·cos θ are equal and opposite.'
+            },
+            {
+              label: 'Step 3 — Cancel Opposite Terms & Group Like Terms',
+              math: '= (sin²θ + cos²θ) + (sin²θ + cos²θ)',
+              note: 'Group each sin²θ with cos²θ cleanly.'
+            },
+            {
+              label: 'Step 4 — Apply Fundamental Trigonometric Identity',
+              math: '= 1 + 1 = 2 = R.H.S.  (Proved)',
+              note: 'Since sin²θ + cos²θ = 1 for all angles θ.'
+            }
+          ]
+        },
+        class12: {
+          badge: 'Class 12 NEB Calculus • Derivative First Principles / Chain Rule',
+          title: 'Find dy/dx if y = ln(sin x) + x³',
+          tip: 'Differentiate term by term: use the Chain Rule for ln(u) where d/dx[ln(u)] = (1/u)·(du/dx), and the Power Rule for xⁿ.',
+          steps: [
+            {
+              label: 'Step 1 — Differentiate Both Sides with Respect to x',
+              math: 'dy/dx = d/dx [ ln(sin x) ] + d/dx [ x³ ]',
+              note: 'Apply the sum rule of differentiation.'
+            },
+            {
+              label: 'Step 2 — Apply Chain Rule to ln(sin x)',
+              math: 'd/dx [ ln(sin x) ] = (1 / sin x) · d/dx(sin x) = cos x / sin x',
+              note: 'Remember: derivative of sin x is cos x.'
+            },
+            {
+              label: 'Step 3 — Apply Power Rule to x³',
+              math: 'd/dx [ x³ ] = 3x³⁻¹ = 3x²',
+              note: 'Using d/dx(xⁿ) = n·xⁿ⁻¹.'
+            },
+            {
+              label: 'Step 4 — Simplify Trigonometric Ratio for Final Answer',
+              math: 'dy/dx = cot x + 3x²',
+              note: 'Since cos x / sin x = cot x. Box your final answer clearly in exams.'
+            }
+          ]
+        }
+      };
+
+      let currentKey = 'class10';
+      let visibleCount = 1;
+
+      const badgeEl = document.getElementById('problem-badge');
+      const titleEl = document.getElementById('problem-title');
+      const tipEl = document.getElementById('mentor-tip');
+      const stepsContainer = document.getElementById('steps-container');
+      const stepCounter = document.getElementById('step-counter');
+      const btnNextStep = document.getElementById('btn-next-step');
+      const btnResetSteps = document.getElementById('btn-reset-steps');
+      const btnShowAll = document.getElementById('btn-show-all');
+      const btnProb10 = document.getElementById('btn-problem-10');
+      const btnProb12 = document.getElementById('btn-problem-12');
+
+      function renderSolver() {
+        const data = problems[currentKey];
+        badgeEl.textContent = data.badge;
+        titleEl.textContent = data.title;
+        tipEl.textContent = data.tip;
+
+        stepsContainer.innerHTML = '';
+        data.steps.forEach((step, index) => {
+          const isRevealed = index < visibleCount;
+          const stepDiv = document.createElement('div');
+          stepDiv.className = isRevealed
+            ? 'step-transition p-4 sm:p-5 rounded-xl border-2 border-ink bg-chalk'
+            : 'step-transition p-4 sm:p-5 rounded-xl border border-dashed border-ink/30 bg-mist/60 opacity-60';
+
+          if (isRevealed) {
+            stepDiv.innerHTML = `
+              <div class="flex items-center justify-between gap-2 mb-1.5">
+                <span class="text-xs font-bold uppercase tracking-wider text-ink">${step.label}</span>
+                <span class="text-[11px] font-mono text-ash">Unlocked</span>
+              </div>
+              <p class="font-mono text-sm sm:text-base font-semibold text-ink bg-mist px-3 py-2 rounded-lg border border-ink/10 overflow-x-auto">${step.math}</p>
+              <p class="text-xs text-ash mt-2">${step.note}</p>
+            `;
+          } else {
+            stepDiv.innerHTML = `
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-bold uppercase tracking-wider text-ash">${step.label}</span>
+                <span class="text-xs font-semibold text-ink">Click "Reveal Next Step" to unlock</span>
+              </div>
+            `;
+          }
+          stepsContainer.appendChild(stepDiv);
+        });
+
+        stepCounter.textContent = `Showing ${visibleCount} of ${data.steps.length} steps`;
+        btnNextStep.disabled = visibleCount >= data.steps.length;
+        btnNextStep.classList.toggle('opacity-40', visibleCount >= data.steps.length);
+      }
+
+      btnNextStep.addEventListener('click', () => {
+        const total = problems[currentKey].steps.length;
+        if (visibleCount < total) {
+          visibleCount++;
+          renderSolver();
+        }
+      });
+
+      btnResetSteps.addEventListener('click', () => {
+        visibleCount = 1;
+        renderSolver();
+      });
+
+      btnShowAll.addEventListener('click', () => {
+        visibleCount = problems[currentKey].steps.length;
+        renderSolver();
+      });
+
+      btnProb10.addEventListener('click', () => {
+        currentKey = 'class10';
+        visibleCount = 1;
+        btnProb10.classList.add('bg-ink', 'text-chalk');
+        btnProb10.classList.remove('bg-chalk', 'text-ink');
+        btnProb12.classList.add('bg-chalk', 'text-ink');
+        btnProb12.classList.remove('bg-ink', 'text-chalk');
+        renderSolver();
+      });
+
+      btnProb12.addEventListener('click', () => {
+        currentKey = 'class12';
+        visibleCount = 1;
+        btnProb12.classList.add('bg-ink', 'text-chalk');
+        btnProb12.classList.remove('bg-chalk', 'text-ink');
+        btnProb10.classList.add('bg-chalk', 'text-ink');
+        btnProb10.classList.remove('bg-ink', 'text-chalk');
+        renderSolver();
+      });
+
+      // Initialize solver on load
+      renderSolver();
+
+      // 4. Student Enrollment Inquiry Form Handler
+      const form = document.getElementById('enrollment-form');
+      const formError = document.getElementById('form-error');
+      const formConfirmation = document.getElementById('form-confirmation');
+      const confirmationSummary = document.getElementById('confirmation-summary');
+      const btnAnotherInquiry = document.getElementById('btn-another-inquiry');
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const studentName = document.getElementById('student-name').value.trim();
+          const phoneNumber = document.getElementById('phone-number').value.trim();
+          const grade = document.getElementById('grade-select').value;
+          const shift = document.getElementById('shift-select').value;
+
+          if (!studentName || !phoneNumber || !grade) {
+            formError.classList.remove('hidden');
+            return;
+          }
+
+          formError.classList.add('hidden');
+          form.classList.add('hidden');
+          confirmationSummary.innerHTML = `
+            Thank you, <strong class="text-ink">${studentName}</strong>! We have reserved a free Mathematics diagnostic &amp; demo seat for <strong class="text-ink">${grade}</strong> (${shift}). Our academic mentor will contact <strong class="text-ink">${phoneNumber}</strong> shortly.
+          `;
+          formConfirmation.classList.remove('hidden');
+        });
+      }
+
+      if (btnAnotherInquiry) {
+        btnAnotherInquiry.addEventListener('click', () => {
+          form.reset();
+          formConfirmation.classList.add('hidden');
+          form.classList.remove('hidden');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
